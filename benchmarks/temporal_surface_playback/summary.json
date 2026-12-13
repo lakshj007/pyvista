@@ -1,0 +1,119 @@
+{
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_count": 8,
+    "memory_gib": 24.0,
+    "pyvista": "0.50.dev0",
+    "pyvista_file": "/Users/lakshjain/pyvista-hdf-review/pyvista/__init__.py",
+    "vtk": "(9, 7, 2)",
+    "numpy": "2.5.5",
+    "h5py": "3.16.0",
+    "hdf5": "2.0.0"
+  },
+  "cpu": "Apple M3",
+  "selected_sequential": {
+    "small": {
+      "full_grid": {
+        "select_ms": 0.02058316022157669,
+        "read_ms": 0.5663330666720867,
+        "update_ms": 0.027374830096960068,
+        "render_ms": 5.144791211932898,
+        "total_ms": 5.7955412194132805,
+        "p95_ms": 9.196650283411143,
+        "samples": 33
+      },
+      "surface": {
+        "select_ms": 0.01995800994336605,
+        "read_ms": 0.5005840212106705,
+        "update_ms": 0.028582988306879997,
+        "render_ms": 1.4337089378386736,
+        "total_ms": 2.079583937302232,
+        "p95_ms": 4.855408379808065,
+        "samples": 33
+      },
+      "full_grid_memory": {
+        "peak_median_mib": 253.296875,
+        "peak_max_mib": 253.328125,
+        "after_playback_mib": 252.703125
+      },
+      "surface_memory": {
+        "peak_median_mib": 252.46875,
+        "peak_max_mib": 252.609375,
+        "after_playback_mib": 251.90625
+      },
+      "total_speedup": 2.786875353024521,
+      "render_speedup": 3.588448865840724
+    },
+    "medium": {
+      "full_grid": {
+        "select_ms": 0.021750107407569885,
+        "read_ms": 0.8296659216284752,
+        "update_ms": 0.04479195922613144,
+        "render_ms": 64.86104195937514,
+        "total_ms": 65.902833128348,
+        "p95_ms": 67.994983214885,
+        "samples": 33
+      },
+      "surface": {
+        "select_ms": 0.019292114302515984,
+        "read_ms": 0.5102918948978186,
+        "update_ms": 0.0338749960064888,
+        "render_ms": 1.639750087633729,
+        "total_ms": 2.277999883517623,
+        "p95_ms": 4.752525035291908,
+        "samples": 33
+      },
+      "full_grid_memory": {
+        "peak_median_mib": 342.671875,
+        "peak_max_mib": 343.171875,
+        "after_playback_mib": 342.671875
+      },
+      "surface_memory": {
+        "peak_median_mib": 312.8125,
+        "peak_max_mib": 313.328125,
+        "after_playback_mib": 312.8125
+      },
+      "total_speedup": 28.93013015724246,
+      "render_speedup": 39.55544350845197
+    },
+    "large": {
+      "full_grid": {
+        "select_ms": 0.022042077034711838,
+        "read_ms": 1.419665990397334,
+        "update_ms": 0.13033393770456314,
+        "render_ms": 498.3156251255423,
+        "total_ms": 499.8129999730736,
+        "p95_ms": 507.0146331563592,
+        "samples": 33
+      },
+      "surface": {
+        "select_ms": 0.020458130165934563,
+        "read_ms": 1.1537920217961073,
+        "update_ms": 0.11933408677577972,
+        "render_ms": 1.9599159713834524,
+        "total_ms": 3.344292053952813,
+        "p95_ms": 5.013983231037854,
+        "samples": 33
+      },
+      "full_grid_memory": {
+        "peak_median_mib": 1022.15625,
+        "peak_max_mib": 1022.34375,
+        "after_playback_mib": 1022.15625
+      },
+      "surface_memory": {
+        "peak_median_mib": 758.75,
+        "peak_max_mib": 758.78125,
+        "after_playback_mib": 758.75
+      },
+      "total_speedup": 149.45255734537764,
+      "render_speedup": 254.25356617395926
+    }
+  },
+  "validation": {
+    "numeric_frames": 2538,
+    "screenshot_frames": 72,
+    "pixel_identical_across_modes_and_array_selections": true
+  }
+}

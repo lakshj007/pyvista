@@ -1,0 +1,29 @@
+{
+  "documentation_commit": "e39609354374592fe914f16953d8d4d59b0a0dce",
+  "core_reader_tests": 158,
+  "doctests_passed": 1726,
+  "doctests_skipped": 3,
+  "doctest_name_checks": 3981,
+  "lint": "passed",
+  "docstyle": "passed",
+  "linux_sphinx_warnings_as_errors": "passed",
+  "linux_documentation_image_tests": 4,
+  "linux_environment": {
+    "python": "3.12.16 (main, Oct 28 2026, 02:07:05) [GCC 14.2.0]",
+    "platform": "Linux-6.8.0-117-generic-aarch64-with-glibc2.41",
+    "architecture": "aarch64",
+    "vtk": [
+      9,
+      7,
+      2
+    ],
+    "pyvista": "0.50.dev0",
+    "sphinx": "9.1.0"
+  },
+  "example_vtk_versions_tested": [
+    "9.4.2",
+    "9.7.2"
+  ],
+  "negative_control": "Reversing original point IDs raises AssertionError in actual documentation code",
+  "independent_review": "no blocking findings"
+}
